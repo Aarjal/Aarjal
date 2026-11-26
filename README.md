@@ -10,7 +10,7 @@ Aarjal · he/him
 ---
 
 ### Primary Stack
-![Skills](https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb)
+![Skills](https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,mern)
 
 ### Programming Languages
 ![Skills](https://skillicons.dev/icons?i=js,html,css,c,php,python)
