@@ -1,6 +1,6 @@
 ### Aarjal / README.md
 
-## Hello there, I'm Aarjal ( .- .- .-. .--- .- .-..)
+## Hello there,   I'm Aarjal ( .- .- .-. .--- .- .-..)
 
 Aarjal · he/him
 ![Profile views](https://komarev.com/ghpvc/?username=Aarjal&label=Profile%20views&color=blueviolet&style=flat)
